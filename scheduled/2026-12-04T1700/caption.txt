@@ -1,0 +1,15 @@
+משהו זז היום בעולם ה-AI
+
+Squashfs: Fix a lot of AI issues and AI style issues
+
+מה חדש
+--> Linux-Kernel Archive: Re: [PATCH v3 00/23] Squashfs: fix a lot of AI issues and AI style issues Skip to main content Re: [PATCH v3 00/23] Squashfs: fix a lot of AI issues and AI style issues From: Phillip Lougher Date: Mon Nov 23 2026 - 04:43:37 EST Next message: Andy Shevchenko: "Re: [PATCH v6 0/7] Add E notation support to kstrtodec64() and IIO sysfs writes" Previous message: Stefano Garzarella: "Re: [PATCH net] vsock: o
+
+לא צריך לעקוב אחרי הכל, מספיק להבין מה זז.
+
+כבר ניסית את זה? ספר בתגובות.
+
+📲 השבוע בערוץ בינה בקטנה: שאלה שדורשת עשרים אתרים, ואתם פותחים עשרים טאבים? התשובה שם, הלינק בביו.
+
+חדשות AI
+#בינהבקטנה #בינהמלאכותית #AI #טכנולוגיה #חדשות
