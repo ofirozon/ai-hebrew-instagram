@@ -1,0 +1,56 @@
+{
+ "category": "news",
+ "copy": {
+  "hook": "משהו זז היום בעולם ה-AI",
+  "headline": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+  "concept": "מה חדש",
+  "explain": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth Jason A. Donenfeld jason at zx2c4.com Wed Dec 2 21:05:49 UTC 2026 Previous message (by thread): [PATCH net v4] wireguard: drain per-peer queues with sentinels Messages sorted by: [ date ] [ thread ] [ subject ] [ author ] Hey folks, If you've been following the Internet lately, I",
+  "takeaway": "לא צריך לעקוב אחרי הכל, מספיק להבין מה זז.",
+  "question": "כבר ניסית את זה? ספר בתגובות.",
+  "tags": [
+   "#בינהמלאכותית",
+   "#AI",
+   "#טכנולוגיה",
+   "#חדשות"
+  ]
+ },
+ "news": {
+  "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+  "description": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth Jason A. Donenfeld jason at zx2c4.com Wed Dec 2 21:05:49 UTC 2026 Previous message (by thread): [PATCH net v4] wireguard: drain per-peer queues with sentinels Messages sorted by: [ date ] [ thread ] [ subject ] [ author ] Hey folks, If you've been following the Internet lately, I'm sure you've noticed the recent chatter [1] about mathematical advances via AI that might impact cryptographic security. I wanted to email you all to let you know that the WireGuard Project is aware of this, and is actively charting a path forward. Firstly, it seems this is as good of a time as any to mention that WireGuard has a 256-bit pre-shared key option. If you have the ability to use this, and you're worried about the implications of the various advances being made, you might consider using it. If you can actually pre-share a key over a secure offline means, the security of the WireGuard protocol comes down to breaking that 256-bit ChaCha20 key, which isn't going to happen, rather than any asymmetric primitive. If you can't pre-share a key like that, you can run a variety of PQ key exchanges (which I suppose now has come to implicitly stand in for, \"primitives that are not yet broken by AI\"), or multiple of such key exchanges combined, through an established WireGuard tunnel, and then pop the result into the pre-shared key slot. I believe some VPN providers are already doing this. These are both good solutions as things stand now. Moving forward, I've already begun investigating updating the protocol for a WireGuard v2. This is not an invitation to \"let's all design it in a mailing list thread\" or something. Rather, this is to inform you that things are in the works. As you know, WireGuard is designed around \"versioned crypto.\" It seems like as things are broken, and we need to roll out new primitives and new ideas, being able to increment the version when needed is a good thing. When things are broken (well, hopefully before things are broken), we'll roll out new software, just like every other software issue that gets fixed. I should be frank though - it is certainly challenging (though hopefully not impossible) to come up with something really elegant that preserves all the properties we know and love about WireGuard, using the current crop of PQ crypto primitives. ECC was really in an ergonomic sweet spot, which we'll have to move on from. But so it goes. Cryptanalytic progress moves forward, and so will WireGuard. Jason [1] https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ Previous message (by thread): [PATCH net v4] wireguard: drain per-peer queues with sentinels Messages sorted by: [ date ] [ thread ] [ subject ] [ author ] More information about the WireGuard mailing list",
+  "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+ },
+ "backlog_items": [
+  6,
+  7,
+  8,
+  9,
+  15,
+  18,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  76,
+  84,
+  95,
+  96,
+  99,
+  13
+ ],
+ "copy_prompt": "אתה כותב עבור \"בינה בקטנה\", עמוד אינסטגרם בעברית שמסביר בינה מלאכותית לאנשים שלא עובדים בתחום.\n\nהסיפור של היום (באנגלית, מתוך פיד חדשות):\nכותרת: Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth\nתקציר: Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth Jason A. Donenfeld jason at zx2c4.com Wed Dec 2 21:05:49 UTC 2026 Previous message (by thread): [PATCH net v4] wireguard: drain per-peer queues with sentinels Messages sorted by: [ date ] [ thread ] [ subject ] [ author ] Hey folks, If you've been following the Internet lately, I'm sure you've noticed the recent chatter [1] about mathematical advances via AI that might impact cryptographic security. I wanted to email you all to let you know that the WireGuard Project is aware of this, and is actively charting a path forward. Firstly, it seems this is as good of a time as any to mention that WireGuard has a 256-bit pre-shared key option. If you have the ability to use this, and you're worried about the implications of the various advances being made, you might consider using it. If you can actually pre-share a key over a secure offline means, the security of the WireGuard protocol comes down to breaking that 256-bit ChaCha20 key, which isn't going to happen, rather than any asymmetric primitive. If you can't pre-share a key like that, you can run a variety of PQ key exchanges (which I suppose now has come to implicitly stand in for, \"primitives that are not yet broken by AI\"), or multiple of such key exchanges combined, through an established WireGuard tunnel, and then pop the result into the pre-shared key slot. I believe some VPN providers are already doing this. These are both good solutions as things stand now. Moving forward, I've already begun investigating updating the protocol for a WireGuard v2. This is not an invitation to \"let's all design it in a mailing list thread\" or something. Rather, this is to inform you that things are in the works. As you know, WireGuard is designed around \"versioned crypto.\" It seems like as things are broken, and we need to roll out new primitives and new ideas, being able to increment the version when needed is a good thing. When things are broken (well, hopefully before things are broken), we'll roll out new software, just like every other software issue that gets fixed. I should be frank though - it is certainly challenging (though hopefully not impossible) to come up with something really elegant that preserves all the properties we know and love about WireGuard, using the current crop of PQ crypto primitives. ECC was really in an ergonomic sweet spot, which we'll have to move on from. But so it goes. Cryptanalytic progress moves forward, and so will WireGuard. Jason [1] https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ Previous message (by thread): [PATCH net v4] wireguard: drain per-peer queues with sentinels Messages sorted by: [ date ] [ thread ] [ subject ] [ author ] More information about the WireGuard mailing list\n\nכתוב את הפוסט בעברית. החזר אך ורק אובייקט JSON, בלי שום טקסט סביבו, עם המפתחות האלה:\n\n\"hook\": שורה אחת, עד 8 מילים ועד 55 תווים, לשקופית הראשונה. אסור לחזור על הכותרת. פתח בחלק הכי מפתיע או הכי מביך בסיפור, זה שגורם למישהו לעצור ולהגיד \"רגע, מה?\". תגיד מה קרה ולא על מה הפוסט, ותנקוב בשם החברה או הכלי, כי זה מה שאנשים מחפשים. מספר ספציפי עדיף על תיאור כללי. השורה חייבת לעמוד לבד גם בלי הקלף, כי היא גם השורה הראשונה של הקאפשן.\n\"headline\": הכותרת עצמה בעברית, עד 90 תווים, ניסוח עיתונאי נקי.\n\"concept\": הרעיון שאפשר לקחת מזה הלאה, 2 עד 5 מילים.\n\"explain\": 2 עד 3 משפטים, עד 300 תווים סך הכל, שמסבירים מה בעצם קרה ולמה זה משנה למישהו רגיל. מספרים ושמות אמיתיים, בלי מילות מילוי.\n\"takeaway\": משפט אחד, עד 80 תווים. מה לקחת מזה, או מה זה אומר על הכיוון שאליו הדברים הולכים. לא עצה גנרית.\n\"question\": שאלה אחת ספציפית לתגובות, עד 80 תווים. לא שאלה גנרית, היא חייבת להתאים רק לפוסט הזה.\n\"tags\": בדיוק 4 האשטגים עם הסולמית. בחר רק תגיות שבן אדם באמת גולש בהן, כלומר תגיה רחבה שיש בה תוכן (למשל #בינהמלאכותית, #ChatGPT, #טכנולוגיה) או שם הכלי שעליו הפוסט. בלי תגיות מומצאות ובלי צירופים ארוכים שאף אחד לא מחפש, בלי קו תחתון, ובלי האשטג של שם העמוד. בחר רק תגיות שבן אדם באמת גולש בהן, כלומר תגיה רחבה שיש בה תוכן (למשל #בינהמלאכותית, #ChatGPT, #טכנולוגיה) או שם הכלי שעליו הפוסט. בלי תגיות מומצאות ובלי צירופים ארוכים שאף אחד לא מחפש, בלי קו תחתון, ובלי האשטג של שם העמוד.\n\n\nשלוש השקופיות נקראות ברצף, בשש שניות בסך הכל, ולכן הן חייבות למשוך אחת את השנייה:\n\n- ה-hook מעלה שאלה. ה-explain עונה בדיוק עליה, לא על שאלה שכנה. אם ה-explain היה מתאים גם מתחת ל-hook אחר, ה-hook שגוי.\n- ה-takeaway הוא המשפט שמישהו חוזר עליו לחבר. הוא לא מסכם את ה-explain, הוא מנחית אותו.\n- רעיון אחד בכל שקופית. אם יש בשקופית \"וגם\", או פסוקית שנייה שיכולה לעמוד לבד, לחתוך אותה.\n- אסור לחזור על שקופית שכבר נכתבה. אף שקופית לא נפתחת בהצגה מחדש של החברה, הכלי או המספר שהשקופית הקודמת כבר נתנה.\n- אסור משפט שמתאר את הפוסט במקום להיות הפוסט. כל משפט בסגנון \"בפוסט הזה נסביר\" או \"חשוב להבין את הנושא\" נמחק.\n- משפטים קצרים. הקורא גולל, והקלף צריך לשרוד מבט ולא קריאה.\n- קונקרטי עדיף על מלא. דבר אחד אמיתי שאפשר לדמיין עדיף על שלושה שמכסים את הנושא.\n- לכתוב לאדם אחד, בגוף שני. \"אתה\" עובד איפה ש\"משתמשים\" לא עובד.\n- מבחן הסף של הערוץ: מה זה נותן לקורא מחר בבוקר. אם התשובה היא \"כלום, זה רק מעניין\", הפוסט לא עובר. הקהל הוא עובדים, פרילנסרים ובעלי עסקים קטנים, לא אנשי הייטק.\n- ה-question חייבת להיות שאלה שמישהו שלא מבין כלום ב-AI יכול לענות עליה, על החוויה שלו, הניחוש שלו או מה שהוא עשה. לא שאלה על הגדרה ולא שאלה שדורשת ידע מוקדם.\n\nכלל העובדות, והוא חזק מכל כלל סגנון כאן: **כל פרט בפוסט חייב להופיע בחומר שנתנו לך.** אסור להוסיף שם של עיתון, של חוקר, של חברה או של מחקר שלא כתוב בחומר, אסור להוסיף מספר שלא כתוב בחומר, ואסור להשלים פרט חסר במשהו שנשמע סביר. אם אין בחומר תקציר ויש רק כותרת, כותבים פוסט שמסתמך על הכותרת בלבד ולא ממציאים את הפרטים. אם לא ברור מי פרסם, לא מזכירים אף גוף תקשורת. פוסט עם ייחוס שגוי הוא כשל חמור יותר מפוסט משעמם.\n\nכללים: עברית תקנית וזורמת, לא תרגומית. בלי סלנג של מתכנתים. מונח באנגלית מותר רק אם אין לו שם עברי מקובל, ואז מסבירים אותו בשלוש מילים במקום. בלי הבטחות, בלי \"ישנה את העולם\", בלי סימני קריאה.\n\nהפוסטים האחרונים בעמוד כבר פתחו את ה-hook במילים האלה: \"משהו\", \"משהו\", \"משהו\". אל תפתח באף אחת מהן. ארבעה פוסטים שמתחילים אותו דבר נראים בגריד כמו פוסט אחד.\n\nבפוסט הזה שדה ה-question חייב להיות שאלה על מספר מהחיים של הקורא, שנפתחת ב\"כמה\" או \"באיזה גיל\", אף פעם לא ניחוש על מחיר או על שוק. כל שאר הכללים לשאלה עדיין חלים.",
+ "question_type": "number",
+ "variant": null
+}
