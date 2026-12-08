@@ -1,0 +1,15 @@
+משהו זז היום בעולם ה-AI
+
+What AI math is like: a look into the sub-n-log-n multiplication algorithm
+
+מה חדש
+Dark Mode Toggle What AI math is like: a look into the sub-n-log-n multiplication algorithm 2026 Dec 07 See all posts What AI math is like: a look into the sub-n-log-n multiplication algorithm Recently, AI has made a significant number of algorithmic discoveries: sub-n-log-n integer multiplication , matrix multiplication in O(n 9/4 ) , disproving the exponential time hypothesis , a quantum quasi-polynomial attack on lattices ,
+
+לא צריך לעקוב אחרי הכל, מספיק להבין מה זז.
+
+כבר ניסית את זה? ספר בתגובות.
+
+📲 עוד כלים וחדשות AI בעברית, כל יום בערוץ בינה בקטנה. הלינק בביו.
+
+חדשות AI
+#בינהבקטנה #בינהמלאכותית #AI #טכנולוגיה #חדשות
