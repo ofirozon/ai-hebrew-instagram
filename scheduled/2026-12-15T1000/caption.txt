@@ -1,0 +1,16 @@
+משהו זז היום בעולם ה-AI
+
+OpenAI's proof of the Extended Riemann Hypothesis passes lean checks
+
+מה חדש
+The extended Riemann hypothesis: verification status The extended Riemann hypothesis openai/math family 384: ERH for Dedekind zeta functions, RH, GRH for primitive Dirichlet characters, Hecke and Artin L-functions Source: openai/math at commit 0a7d702ba75d , Lean v4.34.1, Mathlib d13f23b7 . The solution modules for these challenges and everything they import from the repository come to 1,081 modules and 199,784 lines of Lean ,
+
+לא צריך לעקוב אחרי הכל, מספיק להבין מה זז.
+
+כבר ניסית את זה? ספר בתגובות.
+
+👋 חדשים פה? עקבו אחרי @ai_il_core: AI בעברית, כל יום ובלי ז'רגון.
+📲 עוד כלים וחדשות AI בעברית, כל יום בערוץ בינה בקטנה. הלינק בביו.
+
+חדשות AI
+#בינהבקטנה #בינהמלאכותית #AI #טכנולוגיה #חדשות
