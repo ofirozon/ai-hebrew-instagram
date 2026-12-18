@@ -83,7 +83,7 @@ def _write_story(slot_dir: Path) -> bool:
         html.write_text(_HTML.format(title=escape(TITLE), hint=escape(HINT),
                                      src=card.as_uri()), encoding="utf-8")
         subprocess.run(
-            [CHROME, "--headless", "--disable-gpu", "--allow-file-access-from-files",
+            [CHROME, "--headless", "--timeout=15000", "--disable-gpu", "--allow-file-access-from-files",
              f"--screenshot={out}", f"--window-size={W},{H}",
              "--virtual-time-budget=4000", "--hide-scrollbars", html.as_uri()],
             check=True, capture_output=True, timeout=60,
