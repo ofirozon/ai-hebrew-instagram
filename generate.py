@@ -1230,7 +1230,7 @@ def render_png(html_path: pathlib.Path, png_path: pathlib.Path):
         raise RuntimeError(f"render_png: source HTML does not exist: {html_path}")
 
     subprocess.run(
-        [CHROME, "--headless", "--disable-gpu",
+        [CHROME, "--headless", "--timeout=15000", "--disable-gpu",
          f"--screenshot={png_path}", "--window-size=1080,1080",
          "--virtual-time-budget=4000", "--hide-scrollbars",
          f"file://{html_path}"],
